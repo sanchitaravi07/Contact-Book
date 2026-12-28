@@ -1,23 +1,58 @@
-#Contact Book
-A simple Python-based Contact Book Application that helps users store and manage contact details using a menu-driven interface.
 
-## Features
+
+Contact Book 📒
+
+A simple Python-based command-line application that allows users to store and manage contact details through a menu-driven interface.
+
+Features
+
 - Add new contacts
 - View all saved contacts
--  Search for a contact
--  Delete contacts
--  Exit the application
+- Search for a contact
+- Delete existing contacts
+- Exit the application
 
-## Technologies used
+Technologies Used
+
+- Python
+
+Concepts Used
+
 - Lists
 - Dictionaries
 - Loops
 - Conditional Statements
-- User input handling
-- Basic CRUD operations
+- User Input Handling
+- Basic CRUD Operations
 
-## Project Description
+How to Run
 
-This project is a beginner-friendly Contact Book application built using Python.
-It allows users to create, view, search, and delete contacts.
-The project helped me understand data storage using lists and dictionaries and improve my programming logic.
+1. Clone the repository:
+   
+   git clone [Repository URL]
+
+2. Navigate to the project directory:
+   
+   cd Contact-Book
+
+3. Run the Python program:
+   
+   python contact_book.py
+
+Replace the filename with your actual Python file name.
+
+Project Description
+
+This project provides a simple way to manage contact information through a menu-driven interface. It helped me practise Python fundamentals, data structures and basic CRUD operations.
+
+Learning Outcomes
+
+- Practised storing and managing data using Python lists and dictionaries.
+- Improved understanding of loops and conditional statements.
+- Implemented basic contact management operations.
+
+Author
+
+Sanchita Ravi
+
+Computer Science Engineering Student
